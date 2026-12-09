@@ -10,8 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/luisg0nc/portinhola/actions/workflows/ci.yml"><img src="https://github.com/luisg0nc/portinhola/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-  <a href="https://github.com/luisg0nc/portinhola/actions/workflows/tariff-watch.yml"><img src="https://github.com/luisg0nc/portinhola/actions/workflows/tariff-watch.yml/badge.svg" alt="tariff-watch" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-b3372c" alt="License: AGPL-3.0" /></a>
   <a href="https://github.com/luisg0nc/portinhola/releases"><img src="https://img.shields.io/badge/release-v0.1.0-c2542e" alt="Release" /></a>
 </p>
