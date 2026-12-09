@@ -67,13 +67,14 @@ floor is fabricated data, not a cheap tariff. Transcribe ladders from
 the supplier's official price sheet; if only one kVA point is published,
 derive the others with the access delta and mark them estimated.
 
-## Automated freshness (tariff-watch)
+## Checking freshness (tariff-watch)
 
-A weekly GitHub Actions job (`.github/workflows/tariff-watch.yml`)
-re-parses the official sources (Galp and Endesa price PDFs, Goldenergy's
-reference page, the regulated gas table) and opens a PR when prices
-moved; the PR runs the full test suite, including the potência floor.
+`python -m tools.tariff_watch.main` (after `pip install -e .`) re-parses
+the official sources (Galp and Endesa price PDFs, Goldenergy's reference
+page, the regulated gas table) and updates the tariff files when prices
+moved; run the full test suite afterwards, including the potência floor.
 Comparator-sourced files are only watched: a price-token fingerprint of
 each cited page is kept in `tools/tariff_watch/state.json`, and a change
-opens a `tariff-watch` issue for manual review. Parsers never guess — a
-layout change fails loudly as an issue instead of producing numbers.
+is reported for manual review. Parsers never guess: a layout change fails
+loudly instead of producing numbers. It used to run weekly in GitHub
+Actions; run it by hand now.
